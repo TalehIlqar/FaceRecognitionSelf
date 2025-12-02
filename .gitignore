@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env/
+.venv/
+
+# Virtual Environment
+.venv/
+venv/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Face dataset
+faces/
+
+# PyCharm/VSCode settings
+.vscode/
+.idea/
+
+# Joblib models
+*.pkl
