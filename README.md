@@ -1,6 +1,6 @@
 RealTimeFaceID
 
-This project creates a real-time face recognition system using Python, OpenCV, and scikit-learn.
+This project creates a real-time face recognition system using Python, OpenCV.
 The model extracts features from images with PCA and recognizes faces using SVM.
 
 Features
